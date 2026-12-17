@@ -1,0 +1,5 @@
+/cone
+/bin/
+/dist/
+*.raw
+.DS_Store
