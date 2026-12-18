@@ -1,0 +1,5 @@
+name: cone
+version: 0.1.0
+description: Automatic CLI output compaction via cone for Linux ops, git, docker, and HTTP commands.
+provides_hooks:
+  - transform_terminal_output
