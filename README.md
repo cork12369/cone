@@ -17,6 +17,7 @@ Existing token compactors mostly target either local Git workflows or GitHub/Kub
 | Command | Raw | `cone` | Saved | What it strips |
 |---|---:|---:|---:|---|
 | `dig github.com` | 506 B | 44 B | **91.3%** | `;;` DiG/OPT/Query boilerplate; keeps status + records |
+| `df -h` | 674 B | 206 B | **69.4%** | `/dev/loop*`, `tmpfs`, `overlay` virtual mounts -> TSV |
 | `ss -tulpn` | 13,200 B | 4,530 B | **65.7%** | Padded columns & `users:(("...",pid=...,fd=...))` noise |
 | `ps aux` | 86,888 B | 33,007 B | **62.0%** | `[kworker]`/`[rcu]` kernel threads + VSZ/TTY filler |
 | `git log -n 20` | 6,170 B | 2,433 B | **60.6%** | Multi-line commit headers -> `hash\tdate\tauthor\tsubject` |
